@@ -253,7 +253,7 @@ button { color: inherit; font: inherit; }
   .hero { display: block; min-height: auto; padding-top: calc(var(--header-height) + 64px); }
   .hero h1 { font-size: clamp(3.2rem, 14vw, 6.2rem); }
   .hero-visual { min-height: 360px; margin-top: 48px; }
-  .portrait-wrap { width: min(70vw, 280px); }
+  .portrait-wrap { width: min(65vw, 240px); }
   .shape-b { left: 4%; }
   .shape-c { right: 2%; }
   .section-heading, .manifesto { display: block; }
@@ -307,7 +307,7 @@ button { color: inherit; font: inherit; }
 }
 .filter-button:hover, .filter-button[aria-pressed="true"] { border-color: var(--accent-text); }
 .portrait { filter: none; }
-.portrait-wrap { width: min(100%, 300px); }
+.portrait-wrap { width: min(100%, 280px); }
 @media (max-width: 800px) {
-  .portrait-wrap { width: min(70vw, 280px); }
+  .portrait-wrap { width: min(65vw, 240px); }
 }

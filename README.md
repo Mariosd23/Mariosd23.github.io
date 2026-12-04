@@ -18,7 +18,7 @@ There is no build step and no runtime dependency. The site is plain HTML, CSS an
 index.html                 Content and project case studies
 src/styles.css             Responsive visual system
 src/main.js                Navigation, filters and reveal behaviour
-assets/marios-ntinoulis-upscaled.png Colour profile portrait
+assets/marios-ntinoulis.jpg Colour profile portrait
 assets/favicon.svg          Favicon
 ```
 
