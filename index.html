@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marios Ntinoulis — AI Engineer & Data Scientist</title>
+  <meta name="description" content="AI Engineer and Data Scientist building production LLM systems, multi-agent workflows, data pipelines and applied machine learning.">
+  <meta name="author" content="Marios Ntinoulis">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marios Ntinoulis — AI Engineer & Data Scientist">
+  <meta property="og:description" content="Production LLM systems, data engineering and applied ML—with evidence, tests and architecture.">
+  <meta property="og:url" content="https://mariosd23.github.io/">
+  <meta property="og:image" content="https://mariosd23.github.io/assets/marios-ntinoulis-color.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://mariosd23.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles.css?v=20261204-4">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top">MARIOS NTINOULIS<span> / AI + DATA</span></a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+    <div class="mobile-menu-top">
+      <span class="brand">MARIOS NTINOULIS<span> / AI + DATA</span></span>
+      <button class="menu-close" id="menu-close" type="button" aria-label="Close navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <ul class="mobile-menu-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+  <button class="mobile-menu-backdrop" id="mobile-menu-backdrop" type="button" aria-label="Close navigation" hidden></button>
+
+  <main id="main">
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">AI Engineer · Data Scientist</p>
+        <h1 id="hero-title">I build AI systems <span>that survive production.</span></h1>
+        <p class="hero-intro">Production LLM pipelines, multi-agent research systems and data products—backed by an MSc in Data Science and 6+ years across insurance analytics, applied AI and blockchain engineering.</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#work">Explore selected work</a>
+        </div>
+        <ul class="hero-proof" aria-label="Professional highlights">
+          <li>6+ years engineering & analytics</li>
+          <li>MSc Data Science</li>
+          <li>QA-gated systems, not slideware</li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-label="Portrait of Marios Ntinoulis">
+        <div class="chrome-shape shape-a" aria-hidden="true"></div>
+        <div class="chrome-shape shape-b" aria-hidden="true"></div>
+        <div class="chrome-shape shape-c" aria-hidden="true"></div>
+        <figure class="portrait-wrap">
+          <img class="portrait" src="assets/marios-ntinoulis-color.jpg" alt="Marios Ntinoulis" width="251" height="251">
+          <figcaption class="portrait-caption">Athens, Greece · AI / Data / Backend</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section container manifesto" aria-label="Engineering philosophy">
+      <h2>Not just prompts.<br>Pipelines, evaluation<br>and delivery.</h2>
+      <div class="manifesto-copy">
+        <p>I design and operate automated AI platforms end to end: provider fan-out, structured output, retrieval and verification layers, deterministic risk controls, document generation, and per-job quality checks.</p>
+        <p>My statistical and actuarial background shapes how I evaluate models. My engineering work makes them useful: observable, testable, cost-aware and built around real workflows.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <p>Substantial systems with visible architecture, implementation evidence and honest publication status.</p>
+      </div>
+
+      <div class="work-filters" role="group" aria-label="Filter projects">
+        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI systems</button>
+        <button class="filter-button" type="button" data-filter="data" aria-pressed="false">ML & data</button>
+        <button class="filter-button" type="button" data-filter="tools" aria-pressed="false">Developer tools</button>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing 9 projects</p>
+
+      <aside class="migration-note" aria-label="More projects coming">
+        <strong class="meta-label">More in progress</strong>
+        <p>More projects are being migrated from my other GitHub account and previous build sessions. They will be added here after the same security, attribution and quality cleanup. The remaining repositories will be tidied later.</p>
+      </aside>
+
+      <article class="project reveal" data-category="ai" id="stockanalyst">
+        <div class="project-visual system-map" aria-label="StockAnalyst architecture">
+          <div class="map-column">
+            <span class="map-node">Market + company data</span>
+            <span class="map-node">Portfolio context</span>
+          </div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column">
+            <span class="map-node">Deterministic indicators</span>
+            <span class="map-node accent-node">LLM report pipeline</span>
+            <span class="map-node">Secure async delivery</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Flagship · AI systems</p>
+          <h3>StockAnalyst Agents</h3>
+          <p class="project-lede">Multi-source financial research that turns market data, company filings, sentiment and portfolio context into structured LLM-generated stock analysis.</p>
+          <ul class="project-proof">
+            <li>Five independent data sources and deterministic technical indicators</li>
+            <li>Python seller agent, TypeScript buyer and asynchronous report jobs</li>
+            <li>Signed delivery context, private job tokens and untrusted-content controls</li>
+          </ul>
+          <div class="validation-strip"><span>581 Python tests passed</span><span>361 subtests passed</span><span>207 TypeScript tests passed</span></div>
+          <p class="stack">Python · TypeScript · LLM pipelines · A2A · x402 · Financial data · Docker</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/stockanalyst-agents-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
+          <details class="case-details">
+            <summary>Engineering details</summary>
+            <div class="case-body">
+              <p><strong>Role:</strong> architecture, AI/data workflows, buyer/seller implementation, security controls, deployment assets and validation.</p>
+              <p><strong>Architecture:</strong> data ingestion → normalisation → technical analysis and portfolio P&amp;L → structured report pipeline → LLM analysis → schema-checked storage and delivery.</p>
+              <p><strong>Validation:</strong> Ruff passes. The complete Python suite passed 581 tests and 361 subtests; the TypeScript client passed all 207 tests. Outdated payment test doubles were aligned with the current x402 interfaces without changing payment behaviour.</p>
+              <p><strong>Status:</strong> freshly migrated with no old Git history or embedded credentials. Testnet and mainnet components remain explicitly separated in configuration.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="ai" id="proposal-automation">
+        <div class="project-visual system-map" aria-label="Proposal automation architecture">
+          <div class="map-column">
+            <span class="map-node">Lead + registry data</span>
+            <span class="map-node">Web research</span>
+          </div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column">
+            <span class="map-node">Research agents</span>
+            <span class="map-node accent-node">Document generators</span>
+            <span class="map-node">Per-job QA + audit</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Production · Applied AI</p>
+          <h3>AI Proposal Automation</h3>
+          <p class="project-lede">An insurance workflow platform that turns a raw lead into researched, branded and quality-checked client collateral.</p>
+          <ul class="project-proof">
+            <li>Multi-source company research with identity resolution and relevance gating</li>
+            <li>DOCX, PPTX and PDF generation with brand rules enforced in code</li>
+            <li>Regression harnesses, per-job QA reports and telemetry</li>
+          </ul>
+          <p class="stack">Python · FastAPI · Claude / Kimi / MiniMax · RAG-style verification · Fly.io</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/ai-proposal-automation-showcase" target="_blank" rel="noopener">GitHub case study</a></div>
+          <details class="case-details">
+            <summary>Engineering details</summary>
+            <div class="case-body">
+              <p><strong>Role:</strong> designed, built and operate the platform at Howden Hellas, from lead ingestion to final proposal generation.</p>
+              <p><strong>Data engineering:</strong> scraping, normalisation, deduplication and consolidation of lead and company data into analysis-ready views.</p>
+              <p><strong>AI operations:</strong> provider fan-out, structured JSON, retry and content-filter handling, caching, cost-tiered model selection, QA gates and per-job audit logs.</p>
+              <p><strong>Privacy:</strong> architecture and outcomes are described without publishing employer source code, client data or proprietary presentation assets.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="data" id="cookidoo">
+        <div class="project-visual system-map" aria-label="Cookidoo extension architecture">
+          <div class="map-column">
+            <span class="map-node">Guided cooking steps</span>
+            <span class="map-node">Custom recipes</span>
+          </div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column">
+            <span class="map-node">Typed API models</span>
+            <span class="map-node accent-node">Cookidoo API</span>
+            <span class="map-node">Unit + smoke tests</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Open source · API engineering</p>
+          <h3>Cookidoo API Extensions</h3>
+          <p class="project-lede">Extensions to an MIT-licensed Cookidoo API for structured guided-cooking settings and richer custom-recipe workflows.</p>
+          <ul class="project-proof">
+            <li>Structured time, temperature and speed settings for guided cooking</li>
+            <li>Custom-recipe creation and editing with typed request models</li>
+            <li>TM-series compatibility updates, tests and review-driven refinements</li>
+          </ul>
+          <p class="stack">Python · Async API client · Typed models · Pytest · IoT</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/cookidoo-api" target="_blank" rel="noopener">View repository</a></div>
+          <details class="case-details">
+            <summary>Engineering details</summary>
+            <div class="case-body">
+              <p><strong>Contribution:</strong> structured step settings, custom-recipe workflows, multi-model compatibility, unit and smoke-test extensions, and maintainer-review fixes.</p>
+              <p><strong>Attribution:</strong> based on <a href="https://github.com/miaucl/cookidoo-api" target="_blank" rel="noopener">miaucl/cookidoo-api</a> by Cyrill Raccaud. The upstream MIT licence and attribution are preserved.</p>
+              <p><strong>Maintenance:</strong> expired credentials found in documentation snapshots were redacted in a normal, non-destructive commit. No public history was rewritten.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="data" id="fraud-detection">
+        <div class="project-visual system-map" aria-label="Fraud detection architecture">
+          <div class="map-column">
+            <span class="map-node">1M Ethereum transactions</span>
+            <span class="map-node">BigQuery</span>
+          </div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column">
+            <span class="map-node">PySpark feature pipeline</span>
+            <span class="map-node accent-node">Anomaly ensemble</span>
+            <span class="map-node">Batch + streaming output</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">MSc Big Data · Applied ML</p>
+          <h3>Blockchain Fraud Detection</h3>
+          <p class="project-lede">Distributed anomaly detection across one million Ethereum transactions, with both historical analysis and streaming fraud-monitoring paths.</p>
+          <ul class="project-proof">
+            <li>BigQuery ingestion and PySpark feature engineering</li>
+            <li>Isolation Forest, Local Outlier Factor and an ensemble approach</li>
+            <li>Structured Streaming and Kafka for live anomaly scoring</li>
+          </ul>
+          <div class="validation-strip"><span>1M transactions</span><span>89% reported ensemble accuracy</span><span>19,448 tx/s reported throughput</span></div>
+          <p class="stack">PySpark · BigQuery · Kafka · Scikit-learn · Structured Streaming</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/blockchain-fraud-detection" target="_blank" rel="noopener">View repository</a></div>
+          <details class="case-details">
+            <summary>Engineering details</summary>
+            <div class="case-body">
+              <p><strong>Methodology:</strong> transaction extraction → behavioural and temporal features → distributed anomaly detection → suspicious-address and coordinated-activity analysis.</p>
+              <p><strong>Reported results:</strong> 49,912 anomalies, a 127-address coordinated ring, 89% ensemble accuracy and 51.2-second batch execution. These figures are reported in the academic project README and have not been independently re-benchmarked for this portfolio.</p>
+              <p><strong>Next production step:</strong> reproducible model tracking, independent evaluation and a containerised inference API.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="ai" id="signal-agent">
+        <div class="project-visual system-map" aria-label="Signal agent architecture">
+          <div class="map-column">
+            <span class="map-node">Telegram signals</span>
+            <span class="map-node">TradingView webhooks</span>
+          </div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column">
+            <span class="map-node">Claude structured decision</span>
+            <span class="map-node accent-node">Deterministic risk manager</span>
+            <span class="map-node">Approval + execution</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Agent workflow · Risk controls</p>
+          <h3>Signal Trade Bot</h3>
+          <p class="project-lede">A Claude-powered signal-processing agent that separates probabilistic interpretation from deterministic leverage, margin and execution controls.</p>
+          <ul class="project-proof">
+            <li>Telegram and TradingView ingestion with structured trade decisions</li>
+            <li>Position limits, daily-loss guard, duplicate protection and kill switch</li>
+            <li>Manual approval mode, execution adapter and local audit journal</li>
+          </ul>
+          <p class="stack">Python · Anthropic API · Telethon · aiohttp · Risk management</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/signal-trade-bot-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
+          <details class="case-details">
+            <summary>Engineering details</summary>
+            <div class="case-body">
+              <p><strong>Architecture:</strong> signal router → Claude JSON decision → deterministic risk manager → optional human approval → Hyperliquid execution adapter.</p>
+              <p><strong>Safety:</strong> testnet-first configuration, explicit margin-versus-notional limits, approval expiry, emergency stop and SL/TP handling.</p>
+              <p><strong>Clean migration:</strong> all Telegram session databases, personal journals, local agent state and credentials were excluded. New ignore rules prevent their accidental return.</p>
+              <p><strong>Validation:</strong> Python syntax compilation passes. No profitability or live-performance claim is made.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="tools" id="3d-mcp">
+        <div class="project-visual system-map" aria-label="3D AI Studio MCP architecture">
+          <div class="map-column">
+            <span class="map-node">Text prompt</span>
+            <span class="map-node">Reference image</span>
+          </div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column">
+            <span class="map-node">Python CLI</span>
+            <span class="map-node accent-node">MCP server</span>
+            <span class="map-node">3D model output</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Developer tools · MCP</p>
+          <h3>3D AI Studio Skill</h3>
+          <p class="project-lede">A Python client and Model Context Protocol server that exposes text-to-3D and image-to-3D generation to agent workflows.</p>
+          <ul class="project-proof">
+            <li>CLI for balance checks and multiple generation models</li>
+            <li>MCP integration for Claude Desktop and compatible agent clients</li>
+            <li>Packaged server, registry metadata and installation documentation</li>
+          </ul>
+          <p class="stack">Python · MCP · Generative 3D · API integration · Packaging</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/3daistudio_skill" target="_blank" rel="noopener">View repository</a></div>
+          <details class="case-details">
+            <summary>Engineering details</summary>
+            <div class="case-body">
+              <p><strong>Components:</strong> standalone API client, CLI, direct MCP server and installable MCP package.</p>
+              <p><strong>Validation:</strong> CLI help and Python compilation passed; the MCP package built successfully as a wheel.</p>
+              <p><strong>Clean migration:</strong> fresh Git history, updated ownership and repository links, no old-alias references and no credentials. MIT licence retained under Marios Ntinoulis.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="tools" id="lift-nation">
+        <div class="project-visual system-map" aria-label="Lift Nation Army product workflow">
+          <div class="map-column"><span class="map-node">Member booking</span><span class="map-node">Recurring schedule</span></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column"><span class="map-node">Capacity rules</span><span class="map-node accent-node">Secure serverless API</span><span class="map-node">Admin + activity feed</span></div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Production · Full-stack product</p>
+          <h3>Lift Nation Army</h3>
+          <p class="project-lede">A live gym-booking PWA serving real members, with secure authentication, capacity rules, recurring reservations and administrative workflows.</p>
+          <ul class="project-proof"><li>46 registered users and 213 recorded bookings at audit time</li><li>Google OAuth, role-based administration and activity history</li><li>PWA installation and Android wrapper</li></ul>
+          <p class="stack">React · TypeScript · tRPC · Hono · Supabase · Netlify</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/lift-nation-army-showcase" target="_blank" rel="noopener">GitHub showcase</a><a class="text-link" href="https://liftnationarmy.app" target="_blank" rel="noopener">Live product</a></div>
+          <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Role:</strong> product architecture, frontend, serverless APIs, authentication, booking rules, administration and production hardening.</p><p><strong>Verified:</strong> 46 registered users, 161 active and 52 cancelled bookings, and 234 admin activity events at audit time.</p><p><strong>Public boundary:</strong> only a high-level case study and unauthenticated public screenshot are published. Source code, configuration and member data remain private.</p></div></details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="tools" id="getthere">
+        <div class="project-visual system-map" aria-label="GetThere transit data workflow">
+          <div class="map-column"><span class="map-node">Live OASA telemetry</span><span class="map-node">Official GTFS</span></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column"><span class="map-node">Multimodal routing graph</span><span class="map-node accent-node">Journey planner</span><span class="map-node">PWA + Android TWA</span></div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Production · Geospatial engineering</p>
+          <h3>GetThere</h3>
+          <p class="project-lede">An Athens transit platform combining live OASA information with official GTFS data and in-app multimodal journey planning.</p>
+          <ul class="project-proof"><li>8,421 stops and 674 route patterns</li><li>78,297 transit and walking connections</li><li>Resilient API failover, maps and installable mobile experiences</li></ul>
+          <p class="stack">TypeScript · React · Hono · GTFS · Leaflet · Graph search</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/getthere-showcase" target="_blank" rel="noopener">GitHub showcase</a><a class="text-link" href="https://getthere.kimi.pro" target="_blank" rel="noopener">Live product</a></div>
+          <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Role:</strong> live API integration, GTFS transformation, routing graph, journey UI, resilience and Android packaging.</p><p><strong>Verified:</strong> 469 live OASA line records during the audit, with successful typecheck, production build and live API checks.</p><p><strong>Public boundary:</strong> approved product screenshots and high-level outcomes only. Source code, signing material and build configuration remain private.</p></div></details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="ai" id="priceproof">
+        <div class="project-visual system-map" aria-label="PriceProof verification workflow">
+          <div class="map-column"><span class="map-node">Retailer product pages</span><span class="map-node">Scheduled refresh</span></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column"><span class="map-node">Structured extraction</span><span class="map-node accent-node">LLM + deterministic verification</span><span class="map-node">Trusted price history</span></div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Deployed demo · Applied AI</p>
+          <h3>PriceProof</h3>
+          <p class="project-lede">Retail price intelligence that verifies product-price evidence and checks whether a discount is supported by actual price history.</p>
+          <ul class="project-proof"><li>Four Greek retailers with structured product extraction</li><li>LLM verification with deterministic anti-mismatch safeguards</li><li>Persistent jobs, scheduled refresh and daily-median analytics</li></ul>
+          <div class="validation-strip"><span>17 regression tests passed</span><span>86 price-history points</span></div>
+          <p class="stack">TypeScript · MiniMax · Firecrawl · MySQL · Hono · Data validation</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/priceproof-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
+          <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Role:</strong> full-stack application, hosted extraction, verification workflow, persistent jobs, price analytics and bilingual UX.</p><p><strong>Status:</strong> deployed demonstration, not verified production. Authentication, per-user ownership and operational hardening are required before public production use.</p><p><strong>Public boundary:</strong> no source code, credentials, prompt material, historical local Git data or reusable extraction logic is published.</p></div></details>
+        </div>
+      </article>
+
+      <div class="secondary-projects" aria-label="Additional academic projects">
+        <article class="secondary-row">
+          <h3>Expedia Hotel Recommendations</h3>
+          <p>Word2Vec context-window recommender evaluated against popularity, Markov and last-click baselines. Reported 14.22% Hit Rate@100.</p>
+          <a class="text-link" href="https://github.com/Mariosd23/expedia-hotel-recommendations" target="_blank" rel="noopener">Repository</a>
+        </article>
+        <article class="secondary-row">
+          <h3>Logo Classification</h3>
+          <p>MobileNetV2 transfer learning on Flickr Logos 27, with a custom CNN baseline and a trained Keras model.</p>
+          <a class="text-link" href="https://github.com/Mariosd23/logo-classification" target="_blank" rel="noopener">Repository</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading">
+        <h2 id="expertise-title">Technical depth</h2>
+        <p>Applied across real delivery—not collected as a logo wall.</p>
+      </div>
+      <div class="expertise-grid">
+        <div class="expertise-group">
+          <h3>AI & LLM systems</h3>
+          <ul>
+            <li>Claude, Kimi, MiniMax, OpenAI-compatible APIs</li>
+            <li>Structured output and function calling</li>
+            <li>RAG and verification layers</li>
+            <li>Multi-agent orchestration</li>
+            <li>Evaluation sets and figure guards</li>
+          </ul>
+        </div>
+        <div class="expertise-group">
+          <h3>Backend & delivery</h3>
+          <ul>
+            <li>Python and FastAPI</li>
+            <li>Docker and Fly.io</li>
+            <li>GitHub Actions CI</li>
+            <li>Ruff and pytest</li>
+            <li>Telemetry and audit logging</li>
+          </ul>
+        </div>
+        <div class="expertise-group">
+          <h3>Data & machine learning</h3>
+          <ul>
+            <li>SQL, pandas and scikit-learn</li>
+            <li>XGBoost and LightGBM</li>
+            <li>PySpark and BigQuery</li>
+            <li>Predictive modelling and segmentation</li>
+            <li>Power BI, Tableau and Excel/VBA</li>
+          </ul>
+        </div>
+        <div class="expertise-group">
+          <h3>Platforms & connectors</h3>
+          <ul>
+            <li>GCP: BigQuery, Cloud Functions, Vertex AI</li>
+            <li>Kubernetes</li>
+            <li>Salesforce SOQL and Bulk API</li>
+            <li>Microsoft 365 Graph</li>
+            <li>React and JavaScript</li>
+          </ul>
+        </div>
+        <div class="expertise-group">
+          <h3>Blockchain engineering</h3>
+          <ul>
+            <li>Solidity and Foundry</li>
+            <li>EVM, BSC, Base and Solana</li>
+            <li>Chainlink oracles and Uniswap V2</li>
+            <li>React/wagmi</li>
+            <li>DeFi security auditing</li>
+          </ul>
+        </div>
+        <div class="expertise-note">
+          <p class="meta-label">Languages</p>
+          <p>Greek — native<br>English — C2 proficiency<br>German — B1 intermediate</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">Experience</h2>
+        <p>AI and data work grounded in insurance, risk and production operations.</p>
+      </div>
+      <div class="experience-list">
+        <article class="experience-row">
+          <h3>Data Analyst & AI Engineer</h3>
+          <p>Howden Hellas · Intelligence & Field Support</p>
+          <time>Apr 2026 — Present</time>
+        </article>
+        <article class="experience-row">
+          <h3>AI Engineer</h3>
+          <p>Independent · Production LLM pipelines and multi-agent research systems</p>
+          <time>Nov 2025 — Present</time>
+        </article>
+        <article class="experience-row">
+          <h3>Blockchain & DeFi Developer</h3>
+          <p>Independent · Smart contracts, launch infrastructure and security auditing</p>
+          <time>2022 — Present</time>
+        </article>
+        <article class="experience-row">
+          <h3>Underwriter</h3>
+          <p>MetLife · Actuarial data, statistical models and complex insurance risk</p>
+          <time>2021 — 2022</time>
+        </article>
+        <article class="experience-row">
+          <h3>Administrator / Analyst / Advisor</h3>
+          <p>Mercer Marsh Benefits · Benefits analytics, executive reporting and client lifecycle</p>
+          <time>2018 — 2021</time>
+        </article>
+      </div>
+      <div class="education">
+        <div class="education-item">
+          <h3>MSc Data Science</h3>
+          <p>University of Nicosia · 2024—2026<br>Machine learning, big data technologies and advanced analytics</p>
+        </div>
+        <div class="education-item">
+          <h3>BSc Statistics & Insurance Science</h3>
+          <p>University of Piraeus · 2012—2018<br>Actuarial science and risk management</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact" id="contact" aria-labelledby="contact-title">
+      <p class="kicker">Contact</p>
+      <h2 id="contact-title">Let’s build something <span>that works.</span></h2>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/marios-ntinoulis" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Mariosd23" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="current-year">2026</span> Marios Ntinoulis · Athens, Greece</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
