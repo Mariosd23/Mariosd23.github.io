@@ -93,7 +93,7 @@
         <button class="filter-button" type="button" data-filter="data" aria-pressed="false">ML & data</button>
         <button class="filter-button" type="button" data-filter="tools" aria-pressed="false">Developer tools</button>
       </div>
-      <p class="filter-status" id="filter-status" aria-live="polite">Showing 10 projects</p>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing 11 projects</p>
 
       <aside class="migration-note" aria-label="More projects coming">
         <strong class="meta-label">More in progress</strong>
@@ -382,6 +382,24 @@
           <p class="stack">Python · FastAPI · React · PDF/OCR · ETL · Data quality</p>
           <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/prospect-sniper-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
           <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Role:</strong> registry and filing ingestion, document extraction, normalisation, caching, API workflows, React interface, scoring and exports.</p><p><strong>Validation:</strong> 19 focused tests, Ruff, ESLint and production build passed; production dependency audit reported zero vulnerabilities.</p><p><strong>Status:</strong> local-only working prototype, not a deployed product. Authentication, durable jobs, CI and a labelled parser-accuracy benchmark remain future work.</p><p><strong>Public boundary:</strong> source code, company contact data, filed statements, cached exports and reusable extraction logic remain private.</p></div></details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="ai" id="travel-assistant">
+        <div class="project-visual system-map" aria-label="Travel assistant agent workflow">
+          <div class="map-column"><span class="map-node">Employee travel request</span><span class="map-node">Supplier options</span></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column"><span class="map-node">Kimi + six typed tools</span><span class="map-node accent-node">Signed approvals + idempotency</span><span class="map-node">Durable booking workflow</span></div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Local prototype · AI engineering</p>
+          <h3>Standalone Travel Assistant</h3>
+          <p class="project-lede">A Telegram business-travel assistant for policy-aware comparison, approvals, booking, repricing and duplicate-order protection.</p>
+          <ul class="project-proof"><li>Kimi integration with six typed agent tools</li><li>Signed approvals, ownership checks and uncertain-outcome reconciliation</li><li>PostgreSQL, DBOS workflows and installable Docker packaging</li></ul>
+          <div class="validation-strip"><span>153 tests passed</span><span>21/21 safety mutations caught</span></div>
+          <p class="stack">Python · Pydantic AI · Kimi · Telegram · DBOS · PostgreSQL</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/standalone-travel-assistant-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
+          <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Contribution:</strong> completed standalone Kimi/runtime integration, supplier-contract fixes, database and Docker setup, packaging, documentation and runtime tests for an existing codebase.</p><p><strong>Validation:</strong> 153 tests passed, all 21 deliberate safety mutations were caught, and timeout recovery completed without duplicate supplier orders.</p><p><strong>Status:</strong> local-only. Live deployment, real DBOS recovery certification, supplier sandboxes, AI evaluation and production observability remain pending.</p><p><strong>Public boundary:</strong> source code, staff data, credentials, supplier configuration and reusable workflow implementation remain private.</p></div></details>
         </div>
       </article>
 
