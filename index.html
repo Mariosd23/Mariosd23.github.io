@@ -96,7 +96,7 @@
         <button class="filter-button" type="button" data-filter="data" aria-pressed="false">ML & data</button>
         <button class="filter-button" type="button" data-filter="tools" aria-pressed="false">Developer tools</button>
       </div>
-      <p class="filter-status" id="filter-status" aria-live="polite">Showing 9 projects</p>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing 10 projects</p>
 
       <aside class="migration-note" aria-label="More projects coming">
         <strong class="meta-label">More in progress</strong>
@@ -367,6 +367,24 @@
           <p class="stack">TypeScript · MiniMax · Firecrawl · MySQL · Hono · Data validation</p>
           <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/priceproof-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
           <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Role:</strong> full-stack application, hosted extraction, verification workflow, persistent jobs, price analytics and bilingual UX.</p><p><strong>Status:</strong> deployed demonstration, not verified production. Authentication, per-user ownership and operational hardening are required before public production use.</p><p><strong>Public boundary:</strong> no source code, credentials, prompt material, historical local Git data or reusable extraction logic is published.</p></div></details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="data" id="prospect-sniper">
+        <div class="project-visual system-map" aria-label="Prospect Sniper data workflow">
+          <div class="map-column"><span class="map-node">ΓΕΜΗ company records</span><span class="map-node">Financial filings</span></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column"><span class="map-node">PDF/OCR extraction</span><span class="map-node accent-node">Evidence + unknown-data controls</span><span class="map-node">Ranked outreach exports</span></div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Local prototype · Data engineering</p>
+          <h3>Prospect Sniper</h3>
+          <p class="project-lede">An evidence-led prospecting workspace that turns Greek registry records and financial filings into a ranked, reviewable outreach shortlist.</p>
+          <ul class="project-proof"><li>ΓΕΜΗ ingestion with pacing, retries and resumable caching</li><li>PDF/OCR turnover and headcount extraction with explicit unknown-data buckets</li><li>Website pre-filtering, evidence review and CSV/XLSX exports</li></ul>
+          <div class="validation-strip"><span>19 focused tests passed</span><span>64 records → 25 website-bearing prospects</span></div>
+          <p class="stack">Python · FastAPI · React · PDF/OCR · ETL · Data quality</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/prospect-sniper-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
+          <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Role:</strong> registry and filing ingestion, document extraction, normalisation, caching, API workflows, React interface, scoring and exports.</p><p><strong>Validation:</strong> 19 focused tests, Ruff, ESLint and production build passed; production dependency audit reported zero vulnerabilities.</p><p><strong>Status:</strong> local-only working prototype, not a deployed product. Authentication, durable jobs, CI and a labelled parser-accuracy benchmark remain future work.</p><p><strong>Public boundary:</strong> source code, company contact data, filed statements, cached exports and reusable extraction logic remain private.</p></div></details>
         </div>
       </article>
 
