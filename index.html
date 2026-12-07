@@ -93,7 +93,7 @@
         <button class="filter-button" type="button" data-filter="data" aria-pressed="false">ML & data</button>
         <button class="filter-button" type="button" data-filter="tools" aria-pressed="false">Developer tools</button>
       </div>
-      <p class="filter-status" id="filter-status" aria-live="polite">Showing 11 projects</p>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing 13 projects</p>
 
       <aside class="migration-note" aria-label="More projects coming">
         <strong class="meta-label">More in progress</strong>
@@ -400,6 +400,42 @@
           <p class="stack">Python · Pydantic AI · Kimi · Telegram · DBOS · PostgreSQL</p>
           <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/standalone-travel-assistant-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
           <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Contribution:</strong> completed standalone Kimi/runtime integration, supplier-contract fixes, database and Docker setup, packaging, documentation and runtime tests for an existing codebase.</p><p><strong>Validation:</strong> 153 tests passed, all 21 deliberate safety mutations were caught, and timeout recovery completed without duplicate supplier orders.</p><p><strong>Status:</strong> local-only. Live deployment, real DBOS recovery certification, supplier sandboxes, AI evaluation and production observability remain pending.</p><p><strong>Public boundary:</strong> source code, staff data, credentials, supplier configuration and reusable workflow implementation remain private.</p></div></details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="ai" id="pepper-password-bot">
+        <div class="project-visual system-map" aria-label="Pepper speech AI workflow">
+          <div class="map-column"><span class="map-node">Scheduled radio capture</span><span class="map-node">Overlapping audio windows</span></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column"><span class="map-node">Offline Whisper transcription</span><span class="map-node accent-node">Extraction + larger-model review</span><span class="map-node">Deduplicated submission log</span></div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Local prototype · Speech AI</p>
+          <h3>Pepper Password Bot</h3>
+          <p class="project-lede">An offline Greek radio workflow that transcribes announcements, detects ambiguous password reads and controls duplicate form submissions.</p>
+          <ul class="project-proof"><li>Resilient FFmpeg capture and overlapping Whisper windows</li><li>Multilingual extraction with larger-model verification</li><li>Deduplication, confirmation checks and a local dashboard</li></ul>
+          <div class="validation-strip"><span>149 FOUND flags in 156 capture records</span><span>14/14 interactive regression cases</span></div>
+          <p class="stack">Python · faster-whisper · FFmpeg · NLP rules · Node.js</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/pepper-password-bot-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
+          <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Role:</strong> audio capture, transcription, extraction rules, fallback logic, form deduplication, audit trails and dashboard.</p><p><strong>Evidence:</strong> 149 FOUND and 6 NOT_FOUND across 156 records; 174 local ok flags and 2 failed flags. These are workflow statuses, not accuracy or verified station-acceptance metrics.</p><p><strong>Status:</strong> currently disabled pending runtime revalidation. The interactive 14/14 regression run was not preserved as a reusable suite.</p><p><strong>Public boundary:</strong> entrant details, form identifiers, recordings, submission history, credentials and machine-specific configuration remain private.</p></div></details>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="tools" id="bulkdl">
+        <div class="project-visual system-map" aria-label="BulkDL automation workflow">
+          <div class="map-column"><span class="map-node">User-supplied links</span><span class="map-node">Browser resolution</span></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-column"><span class="map-node">Concurrent transfers</span><span class="map-node accent-node">Range fallback + resume handling</span><span class="map-node">CLI + local dashboard</span></div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">Local prototype · Developer tools</p>
+          <h3>BulkDL</h3>
+          <p class="project-lede">A browser-assisted batch downloader for lawful local workflows, with concurrent transfers, resume handling and a FastAPI dashboard.</p>
+          <ul class="project-proof"><li>HTMX resolver support and browser-based diagnosis</li><li>Targeted invalid-range recovery and resume-metadata cleanup</li><li>Portable launchers and loopback-safe dashboard defaults</li></ul>
+          <div class="validation-strip"><span>12/12 resolver scenario</span><span>22/22 later real-job resolution</span></div>
+          <p class="stack">Python · Playwright · FastAPI · WebSockets · aria2c</p>
+          <div class="project-actions"><a class="text-link" href="https://github.com/Mariosd23/bulkdl-portfolio-showcase" target="_blank" rel="noopener">GitHub showcase</a></div>
+          <details class="case-details"><summary>Engineering details</summary><div class="case-body"><p><strong>Contribution:</strong> resolver support, invalid-range diagnosis and fallback, launcher correction, preview tooling and verification harnesses for an existing codebase.</p><p><strong>Validation:</strong> 12 resolutions and 12 deliberately stubbed downloads completed with zero failures. Full end-to-end fallback recovery remains unverified.</p><p><strong>Boundary:</strong> presented only for lawful downloads. No host-specific instructions, private URLs or access-control bypass material is published.</p><p><strong>Public boundary:</strong> source code, direct URLs, private pastes, downloaded content and reusable automation logic remain private.</p></div></details>
         </div>
       </article>
 
