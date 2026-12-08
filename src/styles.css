@@ -311,3 +311,58 @@ button { color: inherit; font: inherit; }
 @media (max-width: 800px) {
   .portrait-wrap { width: min(65vw, 240px); }
 }
+
+/* High-visibility project filter toolbar */
+.work-filters {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid var(--rule);
+  background: var(--surface-raised);
+}
+.work-filters::before {
+  content: "FILTER PROJECTS";
+  display: flex;
+  flex: 0 0 100%;
+  align-items: center;
+  margin-bottom: 4px;
+  color: var(--text);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+.filter-button {
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 650;
+  transition: background-color 150ms ease-out, color 150ms ease-out, border-color 150ms ease-out;
+}
+.filter-button:hover {
+  border-color: var(--accent-text);
+  background: oklch(0.94 0.05 105);
+  color: var(--text);
+}
+.filter-button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 750;
+}
+.filter-status {
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+@media (max-width: 800px) {
+  .work-filters { display: grid; grid-template-columns: 1fr 1fr; }
+  .work-filters::before { grid-column: 1 / -1; }
+  .filter-button { width: 100%; padding-inline: 10px; }
+}
