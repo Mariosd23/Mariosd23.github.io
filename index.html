@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected AI, data and software engineering work by Mariosd23, with project evidence, limitations and repository links.">
+  <meta name="author" content="Mariosd23">
+  <meta name="theme-color" content="#fafafa">
+  <meta property="og:title" content="Mariosd23 — Selected engineering work">
+  <meta property="og:description" content="A project index with technical evidence, limitations and source or case-study links.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mariosd23.github.io/">
+  <link rel="canonical" href="https://mariosd23.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles.css?v=20261229-1">
+  <title>Mariosd23 — Selected engineering work</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-shell" id="top">
+    <aside class="site-rail" aria-label="Profile and navigation">
+      <div class="identity-block">
+        <a class="identity" href="#top">
+          <span class="identity-name">Marios Ntinoulis</span>
+          <span class="identity-alias">@Mariosd23</span>
+        </a>
+        <p class="role">AI &amp; data engineering<br>Athens, Greece</p>
+      </div>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#work"><span>Work</span><span aria-hidden="true">15</span></a>
+        <a href="#profile"><span>Profile</span></a>
+        <a href="#contact"><span>Contact</span></a>
+      </nav>
+      <div class="rail-links">
+        <a href="https://www.linkedin.com/in/marios-ntinoulis" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Mariosd23" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="section-label">Selected work / 2022–2026</p>
+        <h1 id="page-title">AI systems, data pipelines and applied engineering.</h1>
+        <p class="intro-copy">A project index covering production systems, local prototypes and academic work. Entries distinguish available evidence from what remains private, unfinished or unverified.</p>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title">Project index</h2>
+          <p>Expand a row for architecture, validation and limitations. Use the copy action for a direct link to any entry.</p>
+        </div>
+
+        <div class="work-controls" aria-label="Project controls">
+          <div class="search-field">
+            <label for="project-search">Search projects</label>
+            <input id="project-search" type="search" placeholder="Name, technology or evidence" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="filters" role="group" aria-label="Filter by project type">
+            <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All <span>15</span></button>
+            <button type="button" class="filter-button" data-filter="ai" aria-pressed="false">AI systems <span>7</span></button>
+            <button type="button" class="filter-button" data-filter="data" aria-pressed="false">Data &amp; ML <span>3</span></button>
+            <button type="button" class="filter-button" data-filter="tools" aria-pressed="false">Products &amp; tools <span>5</span></button>
+          </div>
+        </div>
+        <div class="results-line">
+          <p id="filter-status" role="status" aria-live="polite">Showing 15 of 15 projects</p>
+          <button type="button" id="toggle-all" class="text-button">Expand all</button>
+        </div>
+
+        <div class="project-list" id="project-list">
+          <details class="project" id="stockanalyst-agents" data-category="ai">
+            <summary>
+              <span class="project-heading"><span class="project-title">StockAnalyst Agents</span><span class="project-summary">Multi-source financial research with deterministic indicators and structured LLM reports.</span></span>
+              <span class="project-meta"><span class="project-type">AI systems</span><span class="status-tag">Case study</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> market and company data ingestion, normalisation, technical analysis, portfolio context, asynchronous report jobs and signed delivery.</p>
+                <p><strong>Stack:</strong> Python, TypeScript, LLM pipelines, A2A, x402, financial data and Docker.</p>
+                <p><strong>Recorded validation:</strong> 581 Python tests and 361 subtests passed; the TypeScript client passed 207 tests. Ruff passes.</p>
+                <p><strong>Boundary:</strong> documentation-only public case study. Source remains private; testnet and mainnet configuration are separated.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/stockanalyst-agents-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="stockanalyst-agents">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="ai-proposal-automation" data-category="ai">
+            <summary>
+              <span class="project-heading"><span class="project-title">AI Proposal Automation</span><span class="project-summary">Insurance research and branded document generation with per-job quality checks.</span></span>
+              <span class="project-meta"><span class="project-type">AI systems</span><span class="status-tag">Production</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> company research, identity resolution, relevance gating, provider fan-out, structured output and DOCX, PPTX and PDF generation.</p>
+                <p><strong>Stack:</strong> Python, FastAPI, Claude, Kimi, MiniMax, retrieval checks and Fly.io.</p>
+                <p><strong>Operations:</strong> caching, retry handling, cost-tiered model selection, regression checks, telemetry and per-job audit records.</p>
+                <p><strong>Boundary:</strong> production workflow at Howden Hellas. Public material excludes employer source, client data and proprietary templates.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/ai-proposal-automation-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="ai-proposal-automation">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="cookidoo-api" data-category="tools">
+            <summary>
+              <span class="project-heading"><span class="project-title">Cookidoo API Extensions</span><span class="project-summary">Typed API extensions for guided cooking and custom-recipe workflows.</span></span>
+              <span class="project-meta"><span class="project-type">Products &amp; tools</span><span class="status-tag">Open source</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Contribution:</strong> structured time, temperature and speed settings, custom-recipe creation, typed request models and TM-series compatibility updates.</p>
+                <p><strong>Stack:</strong> Python, asynchronous API client, typed models and pytest.</p>
+                <p><strong>Attribution:</strong> based on <a href="https://github.com/miaucl/cookidoo-api" target="_blank" rel="noopener noreferrer">miaucl/cookidoo-api</a>; the upstream MIT licence and attribution are preserved.</p>
+                <p><strong>Maintenance:</strong> expired credentials found in documentation snapshots were redacted without rewriting public history.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/cookidoo-api" target="_blank" rel="noopener noreferrer">View fork <span aria-hidden="true">↗</span></a><a class="action-link" href="https://github.com/miaucl/cookidoo-api" target="_blank" rel="noopener noreferrer">Upstream <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="cookidoo-api">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="blockchain-fraud-detection" data-category="data">
+            <summary>
+              <span class="project-heading"><span class="project-title">Blockchain Fraud Detection</span><span class="project-summary">Distributed anomaly detection across one million Ethereum transactions.</span></span>
+              <span class="project-meta"><span class="project-type">Data &amp; ML</span><span class="status-tag">MSc project</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Method:</strong> BigQuery ingestion, PySpark features, Isolation Forest, Local Outlier Factor and batch plus Structured Streaming paths.</p>
+                <p><strong>Stack:</strong> PySpark, BigQuery, Kafka and scikit-learn.</p>
+                <p><strong>Reported results:</strong> 49,912 anomalies, a 127-address coordinated ring, 89% ensemble accuracy and 19,448 transactions per second.</p>
+                <p><strong>Limit:</strong> figures come from the academic README and have not been independently re-benchmarked for this portfolio.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/blockchain-fraud-detection" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="blockchain-fraud-detection">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="signal-trade-bot" data-category="ai">
+            <summary>
+              <span class="project-heading"><span class="project-title">Signal Trade Bot</span><span class="project-summary">LLM signal interpretation separated from deterministic leverage and execution controls.</span></span>
+              <span class="project-meta"><span class="project-type">AI systems</span><span class="status-tag">Case study</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> Telegram and TradingView ingestion, structured trade decisions, position limits, daily-loss guard, duplicate protection and kill switch.</p>
+                <p><strong>Stack:</strong> Python, Anthropic API, Telethon, aiohttp and Hyperliquid execution adapter.</p>
+                <p><strong>Controls:</strong> testnet-first configuration, manual approval mode, approval expiry and local audit journal.</p>
+                <p><strong>Boundary:</strong> source, personal journals and credentials remain private. Python compilation passes; no profitability or live-performance claim is made.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/signal-trade-bot-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="signal-trade-bot">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="3d-ai-studio" data-category="tools">
+            <summary>
+              <span class="project-heading"><span class="project-title">3D AI Studio Skill</span><span class="project-summary">Python client and MCP server for text-to-3D and image-to-3D generation.</span></span>
+              <span class="project-meta"><span class="project-type">Products &amp; tools</span><span class="status-tag">Source available</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Components:</strong> standalone API client, CLI, direct MCP server and installable MCP package.</p>
+                <p><strong>Stack:</strong> Python, MCP, generative 3D APIs and Python packaging.</p>
+                <p><strong>Recorded validation:</strong> CLI help and Python compilation passed; the MCP package built successfully as a wheel.</p>
+                <p><strong>Boundary:</strong> credentials and local generation outputs are excluded. MIT licence retained.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/3daistudio_skill" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="3d-ai-studio">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="lift-nation-army" data-category="tools">
+            <summary>
+              <span class="project-heading"><span class="project-title">Lift Nation Army</span><span class="project-summary">Member booking, capacity rules and administration for a working gym.</span></span>
+              <span class="project-meta"><span class="project-type">Products &amp; tools</span><span class="status-tag">Live product</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> recurring reservations, capacity enforcement, waitlists, Google OAuth, role-based administration and activity history.</p>
+                <p><strong>Stack:</strong> React, TypeScript, tRPC, Hono, Supabase, Netlify and PWA packaging.</p>
+                <p><strong>Audit snapshot:</strong> 46 registered users, 161 active and 52 cancelled bookings, and 234 admin activity events.</p>
+                <p><strong>Boundary:</strong> public case study and unauthenticated screenshot only. Source, configuration and member data remain private.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://liftnationarmy.app" target="_blank" rel="noopener noreferrer">Open live product <span aria-hidden="true">↗</span></a><a class="action-link" href="https://github.com/Mariosd23/lift-nation-army-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="lift-nation-army">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="getthere" data-category="tools">
+            <summary>
+              <span class="project-heading"><span class="project-title">GetThere</span><span class="project-summary">Athens transit information and multimodal journey planning.</span></span>
+              <span class="project-meta"><span class="project-type">Products &amp; tools</span><span class="status-tag">Live product</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> live OASA information, official GTFS transformation, multimodal routing, maps and installable mobile experiences.</p>
+                <p><strong>Stack:</strong> TypeScript, React, Hono, GTFS, Leaflet and graph search.</p>
+                <p><strong>Audit snapshot:</strong> 8,421 stops, 674 route patterns and 78,297 transit and walking connections; 469 live OASA line records during the audit.</p>
+                <p><strong>Boundary:</strong> approved screenshots and outcomes are public. Source, signing material and build configuration remain private.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://getthere.kimi.pro" target="_blank" rel="noopener noreferrer">Open live product <span aria-hidden="true">↗</span></a><a class="action-link" href="https://github.com/Mariosd23/getthere-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="getthere">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="priceproof" data-category="ai">
+            <summary>
+              <span class="project-heading"><span class="project-title">PriceProof</span><span class="project-summary">Retail price extraction with LLM checks and deterministic product-matching controls.</span></span>
+              <span class="project-meta"><span class="project-type">AI systems</span><span class="status-tag">Deployed demo</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> structured extraction across four Greek retailers, evidence verification, persistent jobs, price history and daily-median analytics.</p>
+                <p><strong>Stack:</strong> TypeScript, MiniMax, Firecrawl, MySQL, Hono and data validation.</p>
+                <p><strong>Recorded validation:</strong> 17 regression tests passed and 86 price-history points were recorded during the audit.</p>
+                <p><strong>Limit:</strong> deployed demonstration, not verified production. Authentication, per-user ownership and operational hardening remain necessary.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/priceproof-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="priceproof">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="prospect-sniper" data-category="ai">
+            <summary>
+              <span class="project-heading"><span class="project-title">Prospect Sniper</span><span class="project-summary">Evidence-led prospecting from Greek registry records and financial filings.</span></span>
+              <span class="project-meta"><span class="project-type">AI systems</span><span class="status-tag">Local prototype</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> ΓΕΜΗ ingestion, resumable caching, PDF/OCR extraction, evidence review, scoring and CSV/XLSX exports.</p>
+                <p><strong>Stack:</strong> Python, FastAPI, React, PDF/OCR, ETL and data-quality controls.</p>
+                <p><strong>Recorded validation:</strong> 19 focused tests passed; Ruff, ESLint and production build passed. One audit produced 25 website-bearing prospects from 64 records.</p>
+                <p><strong>Limit:</strong> local-only prototype. Source, contact data, filed statements and cached exports remain private.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/prospect-sniper-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="prospect-sniper">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="travel-assistant" data-category="ai">
+            <summary>
+              <span class="project-heading"><span class="project-title">Standalone Travel Assistant</span><span class="project-summary">Policy-aware business travel comparison, approvals and booking safeguards.</span></span>
+              <span class="project-meta"><span class="project-type">AI systems</span><span class="status-tag">Local prototype</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Contribution:</strong> standalone Kimi/runtime integration, supplier-contract fixes, database and Docker setup, packaging and runtime tests.</p>
+                <p><strong>Stack:</strong> Python, Pydantic AI, Kimi, Telegram, DBOS, PostgreSQL and Docker.</p>
+                <p><strong>Recorded validation:</strong> 153 tests passed and all 21 deliberate safety mutations were caught; timeout recovery completed without duplicate supplier orders.</p>
+                <p><strong>Limit:</strong> local-only. Live deployment, supplier sandboxes, AI evaluation and production observability remain pending.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/standalone-travel-assistant-showcase" target="_blank" rel="noopener noreferrer">Read case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="travel-assistant">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="pepper-password-bot" data-category="ai">
+            <summary>
+              <span class="project-heading"><span class="project-title">Pepper Password Bot</span><span class="project-summary">Offline Greek radio transcription with extraction review and submission deduplication.</span></span>
+              <span class="project-meta"><span class="project-type">AI systems</span><span class="status-tag">Local prototype</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Scope:</strong> resilient FFmpeg capture, overlapping Whisper windows, extraction rules, larger-model review and a local dashboard.</p>
+                <p><strong>Stack:</strong> Python, faster-whisper, FFmpeg, NLP rules and Node.js.</p>
+                <p><strong>Audit records:</strong> 149 FOUND and 6 NOT_FOUND flags across 156 captures; an interactive extraction regression run passed 14/14 cases.</p>
+                <p><strong>Limit:</strong> currently disabled pending runtime revalidation. FOUND is a workflow status, not an accuracy metric; the interactive suite was not preserved.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/pepper-password-bot" target="_blank" rel="noopener noreferrer">Repository &amp; case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="pepper-password-bot">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="bulkdl" data-category="tools">
+            <summary>
+              <span class="project-heading"><span class="project-title">BulkDL</span><span class="project-summary">Browser-assisted batch downloads with concurrent transfers and resume handling.</span></span>
+              <span class="project-meta"><span class="project-type">Products &amp; tools</span><span class="status-tag">Local prototype</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Contribution:</strong> HTMX resolver support, invalid-range diagnosis and fallback, launcher correction and verification harnesses.</p>
+                <p><strong>Stack:</strong> Python, Playwright, FastAPI, WebSockets, aria2c and httpx.</p>
+                <p><strong>Recorded validation:</strong> 12 resolutions and 12 deliberately stubbed downloads completed without failures; a later real job resolved 22/22 links.</p>
+                <p><strong>Limit:</strong> local-only and unfinished. Full fallback recovery was not verified; authentication, persistent jobs, committed tests and CI remain future work.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/bulkdl-portfolio" target="_blank" rel="noopener noreferrer">Repository &amp; case study <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="bulkdl">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="expedia-hotel-recommendations" data-category="data">
+            <summary>
+              <span class="project-heading"><span class="project-title">Expedia Hotel Recommendations</span><span class="project-summary">Session-based Word2Vec recommendations compared with four baseline methods.</span></span>
+              <span class="project-meta"><span class="project-type">Data &amp; ML</span><span class="status-tag">MSc project</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Method:</strong> context-window embeddings evaluated against popularity, Markov and last-click baselines.</p>
+                <p><strong>Stack:</strong> Python, Word2Vec, recommender evaluation and academic reporting.</p>
+                <p><strong>Reported result:</strong> 14.22% Hit Rate@100, a 2.08 percentage-point improvement over the reported baseline.</p>
+                <p><strong>Boundary:</strong> academic project; metrics are presented as reported in the repository rather than as independent production benchmarks.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/expedia-hotel-recommendations" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="expedia-hotel-recommendations">Copy project link</button></div>
+            </div>
+          </details>
+
+          <details class="project" id="logo-classification" data-category="data">
+            <summary>
+              <span class="project-heading"><span class="project-title">Logo Classification</span><span class="project-summary">MobileNetV2 transfer learning with a custom CNN comparison.</span></span>
+              <span class="project-meta"><span class="project-type">Data &amp; ML</span><span class="status-tag">MSc project</span></span>
+              <span class="details-marker" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <div class="project-facts">
+                <p><strong>Method:</strong> transfer learning on Flickr Logos 27, compared with a custom convolutional baseline.</p>
+                <p><strong>Stack:</strong> Python, TensorFlow, Keras, MobileNetV2 and Jupyter.</p>
+                <p><strong>Artifacts:</strong> training notebook, evaluation outputs and a trained Keras model are available in the repository.</p>
+                <p><strong>Boundary:</strong> academic classification project; no production inference service or independent benchmark is claimed.</p>
+              </div>
+              <div class="project-actions"><a class="action-link" href="https://github.com/Mariosd23/logo-classification" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a><button class="copy-link" type="button" data-project="logo-classification">Copy project link</button></div>
+            </div>
+          </details>
+        </div>
+        <div class="no-results" id="no-results" hidden>
+          <p>No projects match the current search and filter.</p>
+          <button type="button" id="clear-filters" class="action-link">Clear filters</button>
+        </div>
+      </section>
+
+      <section class="profile-section" id="profile" aria-labelledby="profile-title">
+        <div class="section-heading">
+          <h2 id="profile-title">Profile</h2>
+          <p>Professional context and the technical areas used in the projects above.</p>
+        </div>
+        <div class="profile-grid">
+          <div>
+            <h3>Experience</h3>
+            <dl class="timeline">
+              <div><dt>Data Analyst &amp; AI Engineer</dt><dd>Howden Hellas<br><time>Apr 2026 — present</time></dd></div>
+              <div><dt>AI Engineer</dt><dd>Independent<br><time>Nov 2025 — present</time></dd></div>
+              <div><dt>Blockchain &amp; DeFi Developer</dt><dd>Independent<br><time>2022 — present</time></dd></div>
+              <div><dt>Underwriter</dt><dd>MetLife<br><time>2021 — 2022</time></dd></div>
+              <div><dt>Administrator / Analyst / Advisor</dt><dd>Mercer Marsh Benefits<br><time>2018 — 2021</time></dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <dl class="timeline">
+              <div><dt>MSc Data Science</dt><dd>University of Nicosia<br><time>2024 — 2026</time></dd></div>
+              <div><dt>BSc Statistics &amp; Insurance Science</dt><dd>University of Piraeus<br><time>2012 — 2018</time></dd></div>
+            </dl>
+            <h3 class="technical-title">Technical areas</h3>
+            <ul class="technical-list">
+              <li><span>AI systems</span>Structured output, tool use, retrieval checks, evaluation and multi-agent workflows</li>
+              <li><span>Backend</span>Python, FastAPI, TypeScript, Docker, asynchronous jobs and telemetry</li>
+              <li><span>Data &amp; ML</span>SQL, pandas, scikit-learn, PySpark, BigQuery and applied modelling</li>
+              <li><span>Blockchain</span>Solidity, Foundry, EVM integrations and deterministic risk controls</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <h2 id="contact-title">Contact</h2>
+          <p>For professional discussion, use LinkedIn. Repository-specific questions can use the relevant GitHub repository.</p>
+        </div>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/marios-ntinoulis" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>marios-ntinoulis ↗</span></a>
+          <a href="https://github.com/Mariosd23" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>@Mariosd23 ↗</span></a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>@Mariosd23 · <span id="current-year">2026</span></span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
